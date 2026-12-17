@@ -8,16 +8,16 @@ load_dotenv()
 def get_fast_llm():
     """Ultra-cheap model for grading chunks, routing, and verification."""
     return ChatOpenAI(
-        model="gpt-5-nano",
-        temperature=0,
+        model="gpt-6-luna",
+        
         max_tokens=512,
     )
 
 def get_reasoning_llm():
     """Low-cost model with strong coding & structured output quality."""
     return ChatOpenAI(
-        model="gpt-5-mini",
-        temperature=0.2,
+        model="gpt-6-luna",
+        
         max_tokens=1024,
     )
 

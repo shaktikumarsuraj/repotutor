@@ -1,32 +1,50 @@
 # 🧠 RepoTutor
 
-\<h1 align="center">🚀 RepoTutor — Your AI-Powered Coding Companion\</h1>
+<h1 align="center">🚀 RepoTutor — Your AI-Powered Coding Companion</h1>
 
-\<p align="center">   \<b>Understand Code. Find Bugs. Learn Smarter.\</b>   \<br/>   An intelligent coding assistant powered by LLMs, RAG, and autonomous AI agents. \</p>
+<p align="center">
+  <b>Understand Code. Find Bugs. Learn Smarter.</b>
+  <br>
+  An intelligent coding assistant powered by LLMs, RAG, and AI agents.
+</p>
 
-\<p align="center">   \<a href="[https://repotutor-kpyfyrcwmmwzez534vfvye.streamlit.app/](https://repotutor-kpyfyrcwmmwzez534vfvye.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Visit_RepoTutor-FF4B4B?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Visit_RepoTutor-FF4B4B?style=for-the-badge)" />   \</a>   \<a href="[https://github.com/shaktikumarsuraj/repotutor](https://github.com/shaktikumarsuraj/repotutor)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<p align="center">
+  <a href="https://repotutor-kpyfyrcwmmwzez534vfvye.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_RepoTutor-FF4B4B?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/shaktikumarsuraj/repotutor">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=chainlink\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangGraph-AI%20Agents-purple?style=flat-square](https://img.shields.io/badge/LangGraph-AI%20Agents-purple?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/OpenAI-API-412991?style=flat-square&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-API-412991?style=flat-square\&logo=openai\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain">
+  <img src="https://img.shields.io/badge/LangGraph-AI%20Agents-purple?style=flat-square" alt="LangGraph">
+  <img src="https://img.shields.io/badge/OpenAI-API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=flat-square" alt="ChromaDB">
+</p>
 
 ---
 
 ## 🌟 What is RepoTutor?
 
-**RepoTutor** is an AI-powered coding assistant that helps developers review code, identify bugs, understand complexity, and explore technical knowledge through a conversational interface.
+**RepoTutor** is an AI-powered coding assistant designed to help developers review code, identify bugs, understand complexity, and explore technical concepts through a conversational interface.
 
-Built using Python, Streamlit, LangChain, and LangGraph, it combines AI reasoning with Retrieval-Augmented Generation (RAG) to deliver context-aware assistance.
+Built using Python, Streamlit, LangChain, and LangGraph, RepoTutor combines AI reasoning with Retrieval-Augmented Generation (RAG) to provide context-aware assistance.
 
-Whether you're debugging a function, reviewing a code snippet, or exploring a programming concept — RepoTutor is here to help!
+Whether you're debugging a function, reviewing code, or exploring a programming concept — RepoTutor is here to help!
 
 ---
 
 ## ✨ Key Features
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
-### 🔍 Intelligent Code Review
+<h3>🔍 Intelligent Code Review</h3>
 
 - 🐛 Bug and edge-case detection
 - 🔐 Security issue identification
@@ -34,10 +52,10 @@ Whether you're debugging a function, reviewing a code snippet, or exploring a pr
 - 📊 Time and space complexity
 - 🛠️ Actionable fix suggestions
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
-### 🧠 Knowledge-Based Answers
+<h3>🧠 Knowledge-Based Answers</h3>
 
 - 📚 Retrieval-Augmented Generation
 - 🔎 Vector similarity search
@@ -45,35 +63,37 @@ Whether you're debugging a function, reviewing a code snippet, or exploring a pr
 - 🌐 Web search fallback
 - 💬 Conversational interaction
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-### 🤖 AI Agent Workflow
+<h3>🤖 AI Agent Workflow</h3>
 
 - LangGraph-powered orchestration
 - Tool-based task routing
 - Parallel code analysis
 - Structured review generation
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%">
 
-### 💻 Interactive Experience
+<h3>💻 Interactive Experience</h3>
 
 - Streamlit chat interface
 - Easy code input
 - Conversational sessions
-- Quick technical assistance
+- Technical assistance
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🏗️ How It Works
+
+RepoTutor uses a tool-based AI agent architecture powered by LangGraph.
 
 ```mermaid
 flowchart TD
@@ -90,6 +110,7 @@ flowchart TD
 
     F --> J["🗄️ ChromaDB"]
     J --> K{"Relevant Context?"}
+
     K -->|Yes| L["💡 Generate Answer"]
     K -->|No| M["🌐 DuckDuckGo Search"]
     M --> L
@@ -97,6 +118,7 @@ flowchart TD
     G --> N["📋 Final Review"]
     H --> N
     I --> N
+
     N --> O["✅ Response"]
     L --> O
 ```
@@ -105,21 +127,21 @@ flowchart TD
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,git,github,vscode](https://skillicons.dev/icons?i=python,git,github,vscode)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" alt="Developer tools">
+</p>
 
-| Technology               | Role                              |
-| :----------------------- | :-------------------------------- |
-| 🐍 Python                | Core programming language         |
-| 🎈 Streamlit             | Interactive web application       |
-| 🔗 LangChain             | LLM integration and orchestration |
-| 🕸️ LangGraph            | Agent workflow management         |
-| 🤖 OpenAI API            | Language model inference          |
-| 🤗 Hugging Face          | Embedding models                  |
-| 🗄️ ChromaDB             | Vector database                   |
-| 🔎 Sentence Transformers | Text embeddings                   |
-| 🌐 DuckDuckGo            | Web search fallback               |
+| Technology | Purpose |
+|:---|:---|
+| 🐍 Python | Core programming language |
+| 🎈 Streamlit | Interactive web interface |
+| 🔗 LangChain | LLM integration and orchestration |
+| 🕸️ LangGraph | Agent workflow management |
+| 🤖 OpenAI API | Language model inference |
+| 🤗 Hugging Face | Embedding models |
+| 🗄️ ChromaDB | Vector database |
+| 🔎 Sentence Transformers | Text embeddings |
+| 🌐 DuckDuckGo | Web search fallback |
 
 ---
 
@@ -184,9 +206,11 @@ Create a `.env` file in the project root:
 OPENAI_API_KEY=your_openai_api_key
 ```
 
-Keep your API key private. Never commit `.env` to GitHub.
+Keep your API key private. Never commit your `.env` file to GitHub.
 
-### 5️⃣ Launch RepoTutor
+For Streamlit Community Cloud, configure the key using Streamlit Secrets.
+
+### 5️⃣ Run the Application
 
 ```bash
 streamlit run app.py
@@ -198,12 +222,12 @@ streamlit run app.py
 
 ## 🧪 What Can You Do With RepoTutor?
 
-| Use Case        | Example                                |
-| :-------------- | :------------------------------------- |
-| 🐛 Debugging    | Find bugs in my Python code            |
-| 🔐 Security     | Identify SQL injection vulnerabilities |
-| ⚡ Optimization  | Analyze time and space complexity      |
-| 📚 Learning     | Explain how this algorithm works       |
+| Use Case | Example |
+|:---|:---|
+| 🐛 Debugging | Find bugs in my Python code |
+| 🔐 Security | Identify SQL injection vulnerabilities |
+| ⚡ Optimization | Analyze time and space complexity |
+| 📚 Learning | Explain how this algorithm works |
 | 🔎 Codebase Q&A | Answer questions using project context |
 
 ---
@@ -221,23 +245,25 @@ streamlit run app.py
 
 ## 👨‍💻 Meet the Developer
 
-\<p align="center">
-&#x20; \<b>Shakti Kumar Suraj\</b>
-&#x20; \<br/>
-&#x20; B.Tech CSE | IIIT Ranchi
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://github.com/shaktikumarsuraj](https://github.com/shaktikumarsuraj)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/shakti-kumar-suraj-b5137a2b4/](https://www.linkedin.com/in/shakti-kumar-suraj-b5137a2b4/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <b>Shakti Kumar Suraj</b>
+  <br>
+  B.Tech Computer Science & Engineering
+  <br>
+  IIIT Ranchi
+  <br><br>
+  <a href="https://github.com/shaktikumarsuraj">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/shakti-kumar-suraj-b5137a2b4/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; ⭐ \<b>If RepoTutor helps you, consider giving this repository a star!\</b>
-&#x20; \<br/>\<br/>
-&#x20; \<i>Built with ❤️, Python, and a passion for making coding smarter.\</i>
-\</p>
+<p align="center">
+  ⭐ <b>If RepoTutor helps you, consider giving this repository a star!</b>
+  <br><br>
+  <i>Built with ❤️, Python, and a passion for making coding smarter.</i>
+</p>
